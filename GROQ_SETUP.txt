@@ -1,0 +1,28 @@
+# ========================================
+# GROQ API SETUP INSTRUCTIONS
+# ========================================
+#
+# 1. Get your FREE Groq API key:
+#    - Visit: https://console.groq.com/
+#    - Sign in or create an account
+#    - Go to "API Keys" section
+#    - Click "Create API Key"
+#    - Copy your key (starts with gsk_...)
+#
+# 2. Replace YOUR_GROQ_API_KEY_HERE below with your actual key
+#
+# 3. Save this file
+#
+# 4. Restart the backend server
+#
+# ========================================
+
+# API Keys
+GROQ_API_KEY=YOUR_GROQ_API_KEY_HERE
+FIRECRAWL_API_KEY=not_required
+
+# Application Settings
+DEFAULT_LANGUAGE=mr
+DEBUG=True
+PORT=8000
+GROQ_MODEL=llama-3.3-70b-versatile

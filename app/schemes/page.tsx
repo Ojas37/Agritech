@@ -10,6 +10,7 @@ import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { apiClient } from '@/lib/api/client'
+import { useLanguage } from '@/lib/language-context'
 import type { FarmerInput, RecommendationResponse, SchemeRecommendation } from '@/lib/types/api'
 import {
   CheckCircle,
@@ -53,6 +54,7 @@ const CROP_STAGE_MAP: Record<string, string> = {
 
 export default function SchemesPage() {
   const searchParams = useSearchParams()
+  const { language: contextLanguage } = useLanguage()
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [recommendations, setRecommendations] = useState<RecommendationResponse | null>(null)
@@ -65,7 +67,11 @@ export default function SchemesPage() {
   const urlCrop = searchParams.get('crop') || 'sugarcane'
   const urlLandSize = searchParams.get('landSize') || '1'
   const urlCropStage = searchParams.get('cropStage') || 'Growing'
+  const urlLanguage = searchParams.get('language') as 'en' | 'mr' | 'hi' | null
   const autoSubmit = searchParams.get('autoSubmit') === 'true'
+
+  // Use URL language if provided, otherwise use context language
+  const preferredLanguage = urlLanguage || contextLanguage
 
   const [formData, setFormData] = useState<FarmerInput>({
     location: {
@@ -79,7 +85,7 @@ export default function SchemesPage() {
     has_irrigation: true,
     has_bank_account: true,
     has_aadhar: true,
-    preferred_language: 'en',
+    preferred_language: preferredLanguage,
   })
 
   // Auto-submit if coming from get-started page with autoSubmit=true
@@ -99,7 +105,7 @@ export default function SchemesPage() {
         has_irrigation: true,
         has_bank_account: true,
         has_aadhar: true,
-        preferred_language: 'en',
+        preferred_language: preferredLanguage,
       })
       // Trigger the API call
       fetchRecommendations({
@@ -114,10 +120,23 @@ export default function SchemesPage() {
         has_irrigation: true,
         has_bank_account: true,
         has_aadhar: true,
-        preferred_language: 'en',
+        preferred_language: preferredLanguage,
       })
     }
   }, [autoSubmit, urlDistrict, hasAutoSubmitted])
+
+  // Re-fetch when language changes (if we already have recommendations)
+  useEffect(() => {
+    if (recommendations && !loading) {
+      // Update form data with new language and re-fetch
+      const updatedFormData = {
+        ...formData,
+        preferred_language: contextLanguage,
+      }
+      setFormData(updatedFormData)
+      fetchRecommendations(updatedFormData)
+    }
+  }, [contextLanguage])
 
   const fetchRecommendations = async (data: FarmerInput) => {
     setLoading(true)

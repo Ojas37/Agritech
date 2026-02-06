@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
+import { useLanguage } from '@/lib/language-context'
 
 const states = [
     'Maharashtra',
@@ -34,6 +35,7 @@ const cropStages = [
 
 export default function GetStartedPage() {
     const router = useRouter()
+    const { language } = useLanguage()
     const [formData, setFormData] = useState({
         state: 'Maharashtra',
         district: '',
@@ -44,13 +46,17 @@ export default function GetStartedPage() {
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault()
-        // Navigate to schemes page with form data as query parameters
+        // Save user's location to localStorage for dashboard weather
+        localStorage.setItem('user_state', formData.state)
+        localStorage.setItem('user_district', formData.district)
+        // Navigate to schemes page with form data as query parameters (including language)
         const params = new URLSearchParams({
             state: formData.state,
             district: formData.district,
             crop: formData.crop,
             landSize: formData.landSize,
             cropStage: formData.cropStage,
+            language: language,
             autoSubmit: 'true'
         })
         router.push(`/schemes?${params.toString()}`)

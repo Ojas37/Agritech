@@ -1,0 +1,26 @@
+# Backend Dependencies for Sugarcane Farmer Advisory Platform
+
+# Core Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-dotenv==1.0.1
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# HTTP Client (pure Python, no C compilation needed)
+httpx==0.26.0
+
+# LLM Provider
+groq==0.4.2
+
+# Web Scraping - Firecrawl v2
+firecrawl-py==2.0.1
+
+# Caching (optional)
+# redis==5.0.1
+
+# CORS
+python-multipart==0.0.9
+
+# Frontend (optional - for testing)
+streamlit==1.31.0

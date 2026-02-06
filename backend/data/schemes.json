@@ -1,0 +1,500 @@
+{
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "name_local": {
+        "mr": "प्रधानमंत्री किसान सन्मान निधी",
+        "hi": "प्रधानमंत्री किसान सम्मान निधि",
+        "en": "Pradhan Mantri Kisan Samman Nidhi"
+      },
+      "description": "Direct income support of ₹6,000 per year to landholding farmer families.",
+      "benefits": {
+        "amount": "₹6,000 per year",
+        "payment_schedule": "3 equal installments of ₹2,000 every 4 months",
+        "calculation_per_hectare": false
+      },
+      "eligibility": [
+        "All landholding farmer families",
+        "Must have cultivable land in their name",
+        "Valid Aadhar card",
+        "Bank account linked to Aadhar"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records (7/12 extract / Khasra-Khatauni)",
+        "Bank passbook with IFSC code",
+        "Mobile number linked to Aadhar"
+      ],
+      "how_to_apply": [
+        "Visit pmkisan.gov.in",
+        "Click 'New Farmer Registration'",
+        "Enter Aadhar number and captcha",
+        "Fill land details and bank information",
+        "Submit and note application number"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "all"
+      ],
+      "priority": "high",
+      "deadline": "Ongoing - Next installment: April 2025",
+      "helpline": "155261 / 011-24300606",
+      "website": "https://pmkisan.gov.in",
+      "source_url": "https://pmkisan.gov.in"
+    },
+    {
+      "id": "pmfby",
+      "name": "PMFBY",
+      "name_local": {
+        "mr": "प्रधानमंत्री फसल बीमा योजना",
+        "hi": "प्रधानमंत्री फसल बीमा योजना",
+        "en": "Pradhan Mantri Fasal Bima Yojana"
+      },
+      "description": "Comprehensive crop insurance against natural calamities, pests, and diseases",
+      "benefits": {
+        "amount": "Full sum insured based on crop and area",
+        "premium_farmer": "Kharif: 2%, Rabi: 1.5%, Horticulture: 5%",
+        "premium_subsidy": "Government pays remaining premium (up to 98%)",
+        "calculation_per_hectare": true,
+        "per_hectare_benefit": "₹30,000 - ₹50,000 (varies by crop)"
+      },
+      "eligibility": [
+        "All farmers growing notified crops",
+        "Both loanee and non-loanee farmers",
+        "Sharecroppers and tenant farmers eligible",
+        "Must enroll before sowing deadline"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records or tenancy agreement",
+        "Bank account details",
+        "Sowing certificate from Patwari/Talathi"
+      ],
+      "how_to_apply": [
+        "Visit nearest bank branch or CSC center",
+        "Or apply online at pmfby.gov.in",
+        "Fill application form with crop details",
+        "Pay premium amount",
+        "Collect acknowledgment receipt"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "sugarcane",
+        "cotton",
+        "soybean",
+        "rice",
+        "wheat",
+        "onion"
+      ],
+      "crop_stages": [
+        "sowing",
+        "growth"
+      ],
+      "priority": "high",
+      "deadline": "Kharif: July 31, Rabi: December 31",
+      "helpline": "1800-180-1551 (Toll Free)",
+      "website": "https://pmfby.gov.in"
+    },
+    {
+      "id": "pm-kusum",
+      "name": "PM-KUSUM",
+      "name_local": {
+        "mr": "पीएम-कुसुम योजना",
+        "hi": "पीएम-कुसुम योजना",
+        "en": "Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan"
+      },
+      "description": "Solar pump subsidy scheme for irrigation - 60% government subsidy",
+      "benefits": {
+        "amount": "60% subsidy on solar pumps",
+        "breakdown": "Central: 30%, State: 30%, Farmer: 40%",
+        "pump_capacity": "2 HP to 10 HP solar pumps",
+        "calculation_per_hectare": false
+      },
+      "eligibility": [
+        "Farmers with agricultural land",
+        "Existing diesel/electric pump owners",
+        "Areas with irrigation potential",
+        "No outstanding electricity dues"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land ownership documents",
+        "Existing pump details (if replacing)",
+        "Bank account details",
+        "Electricity bill (if applicable)"
+      ],
+      "how_to_apply": [
+        "Apply through state agriculture/energy portal",
+        "Or visit district agriculture office",
+        "Submit application with documents",
+        "Pay farmer's 40% contribution",
+        "Installation by empaneled vendor"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "all"
+      ],
+      "priority": "medium",
+      "deadline": "Ongoing - subject to state allocation",
+      "helpline": "1800-180-3333",
+      "website": "https://mnre.gov.in/solar/schemes"
+    },
+    {
+      "id": "mahadbt-equipment",
+      "name": "MahaDBT Farm Equipment Subsidy",
+      "name_local": {
+        "mr": "महाडीबीटी कृषी यांत्रिकीकरण योजना",
+        "hi": "महाडीबीटी कृषि यंत्रीकरण योजना",
+        "en": "MahaDBT Farm Mechanization Scheme"
+      },
+      "description": "Subsidy on tractors, implements, and farm equipment in Maharashtra",
+      "benefits": {
+        "amount": "25% to 50% subsidy depending on category",
+        "tractor_subsidy": "Up to ₹1,25,000 on tractors",
+        "implements_subsidy": "Up to 50% on implements",
+        "calculation_per_hectare": false
+      },
+      "eligibility": [
+        "Maharashtra farmers with land records",
+        "Priority to SC/ST and small farmers",
+        "One equipment per farmer per year",
+        "Must not have availed similar subsidy in 5 years"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "7/12 and 8A land extract",
+        "Caste certificate (if applicable)",
+        "Bank passbook",
+        "Quotation from authorized dealer"
+      ],
+      "how_to_apply": [
+        "Register on mahadbt.maharashtra.gov.in",
+        "Complete Aadhar verification",
+        "Select 'Agriculture Department' schemes",
+        "Apply for desired equipment",
+        "Upload documents and submit"
+      ],
+      "applicable_states": [
+        "maharashtra"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "preparation",
+        "sowing",
+        "harvesting"
+      ],
+      "priority": "medium",
+      "deadline": "First-come-first-served from April 2025",
+      "helpline": "1800-120-8040",
+      "website": "https://mahadbt.maharashtra.gov.in"
+    },
+    {
+      "id": "mahadbt-drip",
+      "name": "MahaDBT Drip Irrigation Subsidy",
+      "name_local": {
+        "mr": "महाडीबीटी ठिबक सिंचन योजना",
+        "hi": "महाडीबीटी ड्रिप सिंचाई योजना",
+        "en": "MahaDBT Micro Irrigation Scheme"
+      },
+      "description": "Subsidy for drip and sprinkler irrigation systems in Maharashtra",
+      "benefits": {
+        "amount": "45% to 55% subsidy",
+        "general_category": "45% subsidy",
+        "sc_st_category": "55% subsidy",
+        "calculation_per_hectare": true,
+        "per_hectare_benefit": "₹40,000 - ₹80,000"
+      },
+      "eligibility": [
+        "Maharashtra farmers with minimum 0.20 hectare land",
+        "Must have assured water source",
+        "Land should be under horticulture/commercial crops",
+        "One-time benefit per land parcel"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "7/12 extract showing water source",
+        "Caste certificate (for SC/ST subsidy)",
+        "Bank account details",
+        "Quotation from empaneled supplier"
+      ],
+      "how_to_apply": [
+        "Register on mahadbt.maharashtra.gov.in",
+        "Apply under 'Micro Irrigation' scheme",
+        "Select type: Drip or Sprinkler",
+        "Enter area and crop details",
+        "Submit with required documents"
+      ],
+      "applicable_states": [
+        "maharashtra"
+      ],
+      "applicable_crops": [
+        "sugarcane",
+        "cotton",
+        "onion"
+      ],
+      "crop_stages": [
+        "preparation",
+        "growth"
+      ],
+      "priority": "high",
+      "deadline": "Ongoing with yearly allocation",
+      "helpline": "1800-120-8040",
+      "website": "https://mahadbt.maharashtra.gov.in"
+    },
+    {
+      "id": "soil-health-card",
+      "name": "Soil Health Card Scheme",
+      "name_local": {
+        "mr": "मृदा आरोग्य पत्रिका योजना",
+        "hi": "मृदा स्वास्थ्य कार्ड योजना",
+        "en": "Soil Health Card Scheme"
+      },
+      "description": "Free soil testing and nutrient recommendations for farmers",
+      "benefits": {
+        "amount": "Free soil testing",
+        "includes": "12 nutrient parameters tested",
+        "recommendations": "Crop-wise fertilizer recommendations",
+        "calculation_per_hectare": false
+      },
+      "eligibility": [
+        "All farmers across India",
+        "One card per landholding",
+        "Valid for 3 years"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records",
+        "Mobile number"
+      ],
+      "how_to_apply": [
+        "Contact local Krishi Vigyan Kendra",
+        "Or visit soilhealth.dac.gov.in",
+        "Collect soil sample as per guidelines",
+        "Submit to nearest testing center",
+        "Receive card with recommendations"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "preparation"
+      ],
+      "priority": "medium",
+      "deadline": "Ongoing",
+      "helpline": "1800-180-1551",
+      "website": "https://soilhealth.dac.gov.in"
+    },
+    {
+      "id": "interest-subvention",
+      "name": "Interest Subvention Scheme",
+      "name_local": {
+        "mr": "व्याज सवलत योजना",
+        "hi": "ब्याज छूट योजना",
+        "en": "Modified Interest Subvention Scheme"
+      },
+      "description": "Reduced interest rate on crop loans - effective rate of 4% for timely repayment",
+      "benefits": {
+        "amount": "Interest subsidy of 5%",
+        "effective_rate": "4% for loans up to ₹3 lakh",
+        "normal_rate": "7% without subvention",
+        "prompt_repayment_bonus": "Additional 3% rebate",
+        "calculation_per_hectare": false
+      },
+      "eligibility": [
+        "Farmers taking crop loans from banks",
+        "Loan amount up to ₹3 lakh per annum",
+        "Must repay within one year",
+        "Linked to Kisan Credit Card"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records",
+        "Bank account/KCC details",
+        "Crop details"
+      ],
+      "how_to_apply": [
+        "Visit any bank offering KCC",
+        "Apply for Kisan Credit Card",
+        "Subvention is automatically applied",
+        "Repay on time for additional 3% benefit"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "all"
+      ],
+      "priority": "high",
+      "deadline": "Ongoing",
+      "helpline": "Contact your bank",
+      "website": "https://www.nabard.org"
+    },
+    {
+      "id": "kcc",
+      "name": "Kisan Credit Card",
+      "name_local": {
+        "mr": "किसान क्रेडिट कार्ड",
+        "hi": "किसान क्रेडिट कार्ड",
+        "en": "Kisan Credit Card"
+      },
+      "description": "Easy credit access for crop production, post-harvest, and consumption needs",
+      "benefits": {
+        "amount": "Credit limit based on landholding and crop",
+        "interest_rate": "4% with subvention for loans up to ₹3 lakh",
+        "insurance": "Free accidental insurance cover",
+        "validity": "5 years with annual renewal",
+        "calculation_per_hectare": true,
+        "per_hectare_benefit": "₹50,000 - ₹1,00,000 credit limit"
+      },
+      "eligibility": [
+        "All farmers - owner cultivators",
+        "Tenant farmers with tenancy proof",
+        "Sharecroppers, oral lessees",
+        "Self Help Groups of farmers"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records (7/12, Patta)",
+        "Passport photo",
+        "Identity proof"
+      ],
+      "how_to_apply": [
+        "Visit nearest bank branch",
+        "Fill KCC application form",
+        "Submit land and identity documents",
+        "Bank will verify and issue card",
+        "Card valid at any ATM"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "all"
+      ],
+      "crop_stages": [
+        "all"
+      ],
+      "priority": "high",
+      "deadline": "Ongoing",
+      "helpline": "Contact your bank",
+      "website": "https://pmkisan.gov.in/KCC.aspx"
+    },
+    {
+      "id": "sugarcane-frf",
+      "name": "Sugarcane Price Support (FRP)",
+      "name_local": {
+        "mr": "ऊस उचित व लाभदायी किंमत",
+        "hi": "गन्ना उचित एवं लाभकारी मूल्य",
+        "en": "Fair and Remunerative Price for Sugarcane"
+      },
+      "description": "Government-mandated minimum price for sugarcane sold to sugar mills",
+      "benefits": {
+        "amount": "₹340 per quintal (FRP 2024-25)",
+        "recovery_linked": "Additional ₹3.40 for every 0.1% increase above 10.25%",
+        "calculation_per_hectare": true,
+        "per_hectare_benefit": "₹2,50,000 - ₹3,50,000 (at 100 tonnes/hectare)"
+      },
+      "eligibility": [
+        "All sugarcane farmers",
+        "Selling to registered sugar mills",
+        "Cane must meet quality standards"
+      ],
+      "documents_required": [
+        "Farmer registration with mill",
+        "Cane supply agreement",
+        "Bank account for payment"
+      ],
+      "how_to_apply": [
+        "Register with local sugar mill",
+        "Get survey number linked",
+        "Supply cane as per schedule",
+        "Payment within 14 days of supply"
+      ],
+      "applicable_states": [
+        "all"
+      ],
+      "applicable_crops": [
+        "sugarcane"
+      ],
+      "crop_stages": [
+        "harvesting"
+      ],
+      "priority": "high",
+      "deadline": "Season: October to April",
+      "helpline": "Contact local sugar mill or cane commissioner",
+      "website": "https://dfpd.gov.in"
+    },
+    {
+      "id": "cotton-msp",
+      "name": "Cotton MSP",
+      "name_local": {
+        "mr": "कापूस किमान आधारभूत किंमत",
+        "hi": "कपास न्यूनतम समर्थन मूल्य",
+        "en": "Minimum Support Price for Cotton"
+      },
+      "description": "Government procurement of cotton at minimum support price",
+      "benefits": {
+        "amount": "Medium Staple: ₹7,121/quintal, Long Staple: ₹7,521/quintal (2024-25)",
+        "procurement": "CCI procures at MSP if market price falls below",
+        "calculation_per_hectare": true,
+        "per_hectare_benefit": "₹50,000 - ₹80,000 (at 8-10 quintals/hectare)"
+      },
+      "eligibility": [
+        "Cotton farmers registered on portal",
+        "Cotton meeting FAQ specifications",
+        "Brought to designated procurement center"
+      ],
+      "documents_required": [
+        "Aadhar Card",
+        "Land records",
+        "Bank account",
+        "Registration on cotton portal"
+      ],
+      "how_to_apply": [
+        "Register at cotcorp.org.in or state portal",
+        "Bring cotton to procurement center",
+        "Get quality tested",
+        "Receive payment in bank account"
+      ],
+      "applicable_states": [
+        "maharashtra",
+        "gujarat",
+        "madhya pradesh",
+        "karnataka"
+      ],
+      "applicable_crops": [
+        "cotton"
+      ],
+      "crop_stages": [
+        "harvesting"
+      ],
+      "priority": "high",
+      "deadline": "October to March procurement season",
+      "helpline": "CCI: 011-23073770",
+      "website": "https://cotcorp.org.in"
+    }
+  ],
+  "last_updated": "2026-02-06 00:14:16",
+  "version": "1.0"
+}
